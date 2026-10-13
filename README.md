@@ -35,7 +35,7 @@ PonyTown Fashion
 
 Pretties Ponies :
 
-[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) , [@misfortunes-s](https://github.com/misfortunes-s) , [@NorthernShine](https://github.com/NorthernShine) , [@evbomc](https://github.com/evbomc) , [@OV3RCA5T](https://github.com/OV3RCA5T) , [@aklangell](https://github.com/aklangell) , [@pixstrs](https://github.com/pixstrs) , [@cellbito](https://github.com/cellbito) , [@FANIELLE](https://github.com/FANIELLE) , [@poisonedRitual](https://github.com/poisonedritual) , [@velvettoru](https://github.com/velvettoru) , [@whokilledmarkiplier](https://github.com/whokilledmarkiplier) , [@lronmary](https://github.com/lronmary) , [@lethaldevotion](https://github.com/lethaldevotion) , [@cosmopilled](https://github.com/cosmopilled) , [@MavaKorolev](https://github.com/MavaKorolev) , [@viimsey](https://github.com/viimsey) , [@winnietism](https://github.com/winnietism) , [@vatrinyasin](https://github.com/vatrinyasin) , [@njqh](https://github.com/njqh) , [@MrNovalite](https://github.com/MrNovalite) , [@Bigguykoi](https://github.com/Bigguykoi) , [@star-employee](https://github.com/star-employee) , [@pastellcloudyy](https://github.com/pastellcloudyy) , [@dr-vanta](https://github.com/dr-vanta) , [@yvoisen](https://github.com/yvoisen) , [@z0mbiepup](https://github.com/z0mbiepup) ,  [@ch3shyre](https://github.com/ch3shyre) , [@princezammiest](https://github.com/princezammiest) , [@SQUEVIL](https://github.com/SQUEVIL) , [@yusions](https://github.com/yusions) , [@conexlonn](https://github.com/conexlonn) ,[@pawspaw](https://github.com/pawspaw) , [@casinolover](https://github.com/casinolover) , [@Nadd-nadd](https://github.com/Nadd-nadd) , [@FinnFxnn](https://github.com/FinnFxnn) , [@love-birds](https://github.com/love-birds) , [@Iovefool](https://github.com/Iovefool) , [@soIeIy](https://github.com/soIeIy) , [@piehiker](https://github.com/piehiker) , [@purelycursedangel](https://github.com/purelycursedangel) , [@ArthiaCarnation](https://github.com/ArthiaCarnation) , [@DANZNC](https://github.com/DANZNC) , [@tragicburn](https://github.com/tragicburn) , [@dawnbreezze](https://github.com/dawnbreezze) , [@AstrolomaniaSyndrome](https://github.com/AstrolomaniaSyndrome) , [@pupfies](https://github.com/pupfies) , [@4-ttaca](https://github.com/4-ttaca)
+[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) , [@misfortunes-s](https://github.com/misfortunes-s) , [@NorthernShine](https://github.com/NorthernShine) , [@evbomc](https://github.com/evbomc) , [@OV3RCA5T](https://github.com/OV3RCA5T) , [@aklangell](https://github.com/aklangell) , [@pixstrs](https://github.com/pixstrs) , [@cellbito](https://github.com/cellbito) , [@FANIELLE](https://github.com/FANIELLE) , [@poisonedRitual](https://github.com/poisonedritual) , [@velvettoru](https://github.com/velvettoru) , [@whokilledmarkiplier](https://github.com/whokilledmarkiplier) , [@lronmary](https://github.com/lronmary) , [@lethaldevotion](https://github.com/lethaldevotion) , [@cosmopilled](https://github.com/cosmopilled) , [@MavaKorolev](https://github.com/MavaKorolev) , [@viimsey](https://github.com/viimsey) , [@winnietism](https://github.com/winnietism) , [@vatrinyasin](https://github.com/vatrinyasin) , [@njqh](https://github.com/njqh) , [@MrNovalite](https://github.com/MrNovalite) , [@Bigguykoi](https://github.com/Bigguykoi) , [@star-employee](https://github.com/star-employee) , [@pastellcloudyy](https://github.com/pastellcloudyy) , [@dr-vanta](https://github.com/dr-vanta) , [@yvoisen](https://github.com/yvoisen) , [@z0mbiepup](https://github.com/z0mbiepup) ,  [@ch3shyre](https://github.com/ch3shyre) , [@princezammiest](https://github.com/princezammiest) , [@SQUEVIL](https://github.com/SQUEVIL) , [@yusions](https://github.com/yusions) , [@conexlonn](https://github.com/conexlonn) ,[@pawspaw](https://github.com/pawspaw) , [@casinolover](https://github.com/casinolover) , [@Nadd-nadd](https://github.com/Nadd-nadd) , [@FinnFxnn](https://github.com/FinnFxnn) , [@love-birds](https://github.com/love-birds) , [@Iovefool](https://github.com/Iovefool) , [@soIeIy](https://github.com/soIeIy) , [@piehiker](https://github.com/piehiker) , [@purelycursedangel](https://github.com/purelycursedangel) , [@ArthiaCarnation](https://github.com/ArthiaCarnation) , [@DANZNC](https://github.com/DANZNC) , [@tragicburn](https://github.com/tragicburn) , [@dawnbreezze](https://github.com/dawnbreezze) , [@AstrolomaniaSyndrome](https://github.com/AstrolomaniaSyndrome) , [@pupfies](https://github.com/pupfies) , [@4-ttaca](https://github.com/4-ttaca) , [@G4LCHAN](https://github.com/G4LCHAN) , [@sv1nzxu](https://github.com/sv1nzxu)
 
 </p>
 
@@ -229,6 +229,8 @@ Characters Of PonyTown :
 
 [@Gatita-here](https://github.com/Gatita-here) ponytown's **Grox** (mcyt) 
 
+[@gardenofdelight](https://github.com/gardenofdelight) ponytown's **Eternal Sugar Cookie** (crk)
+
 [@Heart0fGold](https://github.com/Heart0fGold) ponytown's **Karl** (Guts and Blackpowder) 
 
 [@horrorluvsribs](https://github.com/horrorluvsribs) ponytown's **Horror Sans**
@@ -399,6 +401,10 @@ Characters Of PonyTown :
 
 [@ringodemon](https://github.com/ringodemon) ponytown's **Zuka**
 
+[@ruscanada](https://github.com/ruscanada) ponytown's **Canada** (hetalia)
+
+[@R3QUI3MSINN3R](https://github.com/R3QUI3MSINN3R) ponytown's **Pizza Guy** (pizza game beta) 
+
 [@sorbetflakes](https://github.com/sorbetflakes) ponytown's **Cuphead**
 
 [@sakasamagirlfeeling](https://github.com/sakasamagirlfeeling) ponytown's **Osage-chan**
@@ -446,6 +452,10 @@ Characters Of PonyTown :
 [@sournoxious](https://github.com/sournoxious) ponytown's **Deadpool**
 
 [@SOILMENT](https://github.com/SOILMENT) ponytown's **Scarlet Witch**
+
+[@sv1nzxu](https://github.com/sv1nzxu) ponytown's **So2** (enneagram) 
+
+[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) ponytown's **Mafioso**
 
 [@toxicgemstone](https://github.com/toxicgemstone) ponytown's **Coy Piso**
 
@@ -513,7 +523,7 @@ Characters Of PonyTown :
 
 [@weirdoses](https://github.com/weirdoses) ponytown's **Jaide** (project_jaide)
 
-[@Worm-Farmer](https://github.com/Worm-Farmer) ponytown's **Cyan** (aus)
+[@Worm-Farmer](https://github.com/Worm-Farmer) ponytown's **Pink** (among us rodamrix)
 
 [@xoxo1ia](https://github.com/xoxo1ia) ponytown's **Jeff the Killer**
 
@@ -535,6 +545,14 @@ Duos biggest fan :
 
 [@Fishjam0422](https://github.com/Fishjam0422) is **Galex** 's biggest fan !
 
+[@gardenofdelight](https://github.com/gardenofdelight) is **Eternalflour** 's biggest fan !
+
 [@loosenbuttons](https://github.com/loosenbuttons) is **Kimnson** 's biggest fan !
 
 [@promiseduo](https://github.com/promiseduo) is **Promise duo** 's biggest fan !
+
+[@pupfies](https://github.com/pupfies) is **Scaredy Cat Duo** 's biggest fan !
+
+[@ruscanada](https://github.com/ruscanada) is **Ruscan** 's biggest fan !
+
+[@rickgriimes](https://github.com/rickgriimes) is **Guapoduo** 's biggest fan !

@@ -437,8 +437,6 @@ Characters Of PonyTown (alphabet order) :
 
 [@pandy1234-hub](https://github.com/pandy1234-hub) ponytown's **Poppy** (dandys world) 
 
-[@popfetti](https://github.com/popfetti) ponytown's **Poppy** (dandys world) 
-
 [@rainyourday](https://github.com/rainyourday) ponytown's **Purple** (animation vs minecraft)
 
 [@realdustsans](https://github.com/realdustsans) ponytown's **Dusk Sans**

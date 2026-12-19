@@ -613,6 +613,8 @@ Characters Of PonyTown (alphabet order) :
 
 [@yellowdeltarune](https://github.com/yellowdeltarune) ponytown's **Yellow** (deltarune) 
 
+[@yorii-fu](https://github.com/yorii-fu) ponytown's **Nanami**
+
 [@Xingqiukisser](https://github.com/Xingqiukisser) ponytown's **Xingqiu** (genshin impact) 
 
 [@xxleoloserxx](https://github.com/xxleoloserxx) ponytown's **Barbara** (genshin impact) 
@@ -625,7 +627,9 @@ Duos biggest fan (alphabet order) :
 
 [@albaezdo](https://github.com/albaezdo) is **ScaraBedo** 's biggest fan !
 
-[@B00SF3R](https://github.com/B00SF3R) is **Datasavers** 's biggest fan ! (mcyt)
+[@B00SF3R](https://github.com/B00SF3R) is **Datasavers Duo** 's biggest fan ! (mcyt)
+
+[@decayingcorpses](https://github.com/decayingcorpses) is **Entropy Duo** 's biggest fan ! (mcyt)
 
 [@elolovesclownzy](https://github.com/elolovesclownzy) is **Clownzy** 's biggest fan !
 
@@ -644,3 +648,5 @@ Duos biggest fan (alphabet order) :
 [@rickgriimes](https://github.com/rickgriimes) is **Guapoduo** 's biggest fan !
 
 [@soapgaz](https://github.com/soapgaz) is **Soapgaz** 's biggest fan !
+
+[@weirdoses](https://github.com/weirdoses) is **Fluxarata** 's biggest fan !

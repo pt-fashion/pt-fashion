@@ -519,6 +519,8 @@ Characters Of PonyTown (alphabet order) :
 
 [@soapgaz](https://github.com/soapgaz) ponytown's **Simon Riley**
 
+[@sanguinesilence](https://github.com/sanguinesilence) ponytown's **Blot** (dandys world)
+
 [@toxicgemstone](https://github.com/toxicgemstone) ponytown's **Coy Piso**
 
 [@tomatosu](https://github.com/tomatosu) ponytown's **Sasuke Uchiha**

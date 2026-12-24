@@ -347,6 +347,8 @@ Characters Of PonyTown (alphabet order) :
 
 [@lcorp-wingfounder](https://github.com/lcorp-wingfounder) ponytown's **Ayin** (lobotomy corporation)
 
+[@lcvesick](https://github.com/lcvesick) ponytown's **Ranpo Edogawa**
+
 [@Misteria0](https://github.com/Misteria0) ponytown's **Kenny McCormick**
 
 [@MiguelOharaL0ver](https://github.com/MiguelOharaL0ver) ponytown's **Lyla** (atsv) 
@@ -521,6 +523,8 @@ Characters Of PonyTown (alphabet order) :
 
 [@sanguinesilence](https://github.com/sanguinesilence) ponytown's **Blot** (dandys world)
 
+[@sweetwinee](https://github.com/sweetwinee) ponytown's **Chuuya Nakahara** 
+
 [@toxicgemstone](https://github.com/toxicgemstone) ponytown's **Coy Piso**
 
 [@tomatosu](https://github.com/tomatosu) ponytown's **Sasuke Uchiha**
@@ -652,5 +656,7 @@ Duos biggest fan (alphabet order) :
 [@rickgriimes](https://github.com/rickgriimes) is **Guapoduo** 's biggest fan !
 
 [@soapgaz](https://github.com/soapgaz) is **Soapgaz** 's biggest fan !
+
+[@sweetwinee](https://github.com/sweetwinee) is **Soukoku** 's biggest fan !
 
 [@weirdoses](https://github.com/weirdoses) is **Fluxarata** 's biggest fan !
